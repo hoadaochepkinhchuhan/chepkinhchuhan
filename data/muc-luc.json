@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-11-30T08:55+07:00",
+  "cap_nhat": "2026-11-30T16:04+07:00",
   "so_bai": 628,
   "so_kinh": 554,
   "so_quyen": 1778,
   "so_doi": 587,
   "blog_ok": true,
-  "dau_moc": "2026-11-29T17:49:36.559+07:00"
+  "dau_moc": "2026-11-30T10:36:27.138+07:00"
  },
  "muc": [
   {
@@ -11902,7 +11902,7 @@
     "Danh mục"
    ],
    "ngay": "2026-11-17",
-   "doi": "10.5281/zenodo.22022554",
+   "doi": "10.5281/zenodo.24669645",
    "tai_ve": null,
    "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/11/ai-chanh-tang-tap-12-a.html",
    "tep": "bai/2026-11-ai-chanh-tang-tap-12-a.html",

@@ -14664,5 +14664,23 @@
 "url": "https://zenodo.org/records/24649691/files/T17N0808%20%E4%BD%9B%E8%AA%AA%E7%8A%A2%E5%AD%90%E7%B6%93%20Ph%E1%BA%ADt%20Thuy%E1%BA%BFt%20Kinh%20%C4%90%E1%BB%99c%20T%E1%BB%AD%20%2801%20quy%E1%BB%83n%29.pdf?download=1"
 }
 ]
+},
+"24669645": {
+"tieu_de": "T12N0333 佛說大乘日子王所問經 Phật Thuyết Kinh Đại Thừa Nhật Tử Vương Sở Vấn (01 quyển)",
+"ngay": "2026-11-30",
+"doi_chung": "10.5281/zenodo.24669644",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12N0333 佛說大乘日子王所問經 (file âm).pdf",
+"kb": 1238,
+"url": "https://zenodo.org/records/24669645/files/T12N0333%20%E4%BD%9B%E8%AA%AA%E5%A4%A7%E4%B9%98%E6%97%A5%E5%AD%90%E7%8E%8B%E6%89%80%E5%95%8F%E7%B6%93%20%28file%20%C3%A2m%29.pdf?download=1"
+},
+{
+"ten": "T12n0333_001 - file âm.docx",
+"kb": 982,
+"url": "https://zenodo.org/records/24669645/files/T12n0333_001%20-%20file%20%C3%A2m.docx?download=1"
+}
+]
 }
 }
