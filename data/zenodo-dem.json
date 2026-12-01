@@ -14682,5 +14682,23 @@
 "url": "https://zenodo.org/records/24669645/files/T12n0333_001%20-%20file%20%C3%A2m.docx?download=1"
 }
 ]
+},
+"24704713": {
+"tieu_de": "T12N0343 佛說太子刷護經 Phật Thuyết Kinh Thái Tử Xoát Hộ (01 quyển)",
+"ngay": "2026-12-01",
+"doi_chung": "10.5281/zenodo.24704712",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12n0343_001 - file âm.docx",
+"kb": 977,
+"url": "https://zenodo.org/records/24704713/files/T12n0343_001%20-%20file%20%C3%A2m.docx?download=1"
+},
+{
+"ten": "T12N0343 佛說太子刷護經 Phật Thuyết Kinh Thái Tử Xoát Hộ (01 quyển).pdf",
+"kb": 857,
+"url": "https://zenodo.org/records/24704713/files/T12N0343%20%E4%BD%9B%E8%AA%AA%E5%A4%AA%E5%AD%90%E5%88%B7%E8%AD%B7%E7%B6%93%20Ph%E1%BA%ADt%20Thuy%E1%BA%BFt%20Kinh%20Th%C3%A1i%20T%E1%BB%AD%20Xo%C3%A1t%20H%E1%BB%99%20%2801%20quy%E1%BB%83n%29.pdf?download=1"
+}
+]
 }
 }

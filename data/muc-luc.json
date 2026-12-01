@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-11-30T16:04+07:00",
+  "cap_nhat": "2026-12-01T16:22+07:00",
   "so_bai": 628,
-  "so_kinh": 554,
-  "so_quyen": 1778,
-  "so_doi": 587,
+  "so_kinh": 555,
+  "so_quyen": 1779,
+  "so_doi": 588,
   "blog_ok": true,
-  "dau_moc": "2026-11-30T10:36:27.138+07:00"
+  "dau_moc": "2026-12-01T10:11:57.682+07:00"
  },
  "muc": [
   {
@@ -5805,6 +5805,25 @@
    "tim": "t10n0309 最勝問菩薩十住除垢斷結經 kinh toi thang van bo tat thap tru tru cau doan ket (10 quyen) bo hoa nghiem",
    "nhom": "T",
    "khong_con_tren_blog": true
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0343 佛說太子刷護經 Phật Thuyết Kinh Thái Tử Xoát Hộ (01 quyển)",
+   "ma": "T12n0343",
+   "han": "佛說太子刷護經",
+   "hv": "Phật Thuyết Kinh Thái Tử Xoát Hộ",
+   "quyen": 1,
+   "ngay": "2026-12-01",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.24704713",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/24704713",
+   "tep": "bai/zenodo-24704713.html",
+   "files": 2,
+   "tim": "t12n0343 佛說太子刷護經 phat thuyet kinh thai tu xoat ho (01 quyen) bo bao tich",
+   "nhom": "T"
   },
   {
    "loai": "bai",
