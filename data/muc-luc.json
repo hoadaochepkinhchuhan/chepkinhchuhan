@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-05T09:25+07:00",
+  "cap_nhat": "2026-12-06T04:24+07:00",
   "so_bai": 628,
-  "so_kinh": 555,
-  "so_quyen": 1779,
-  "so_doi": 588,
+  "so_kinh": 557,
+  "so_quyen": 1781,
+  "so_doi": 591,
   "blog_ok": true,
-  "dau_moc": "2026-12-01T10:11:57.682+07:00"
+  "dau_moc": "2026-12-05T23:06:16.880+07:00"
  },
  "muc": [
   {
@@ -5805,6 +5805,44 @@
    "tim": "t10n0309 最勝問菩薩十住除垢斷結經 kinh toi thang van bo tat thap tru tru cau doan ket (10 quyen) bo hoa nghiem",
    "nhom": "T",
    "khong_con_tren_blog": true
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T11N0315a 佛說普門品經 Phật Thuyết Kinh Phổ Môn Phẩm (01 quyển)",
+   "ma": "T11n0315a",
+   "han": "佛說普門品經",
+   "hv": "Phật Thuyết Kinh Phổ Môn Phẩm",
+   "quyen": 1,
+   "ngay": "2026-12-05",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.24863881",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/24863881",
+   "tep": "bai/zenodo-24863881.html",
+   "files": 2,
+   "tim": "t11n0315a 佛說普門品經 phat thuyet kinh pho mon pham (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T11N0315b 佛說普門品經 Phật Thuyết Kinh Phổ Môn Phẩm (01 quyển)",
+   "ma": "T11n0315b",
+   "han": "佛說普門品經",
+   "hv": "Phật Thuyết Kinh Phổ Môn Phẩm",
+   "quyen": 1,
+   "ngay": "2026-12-05",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.24865891",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/24865891",
+   "tep": "bai/zenodo-24865891.html",
+   "files": 2,
+   "tim": "t11n0315b 佛說普門品經 phat thuyet kinh pho mon pham (01 quyen) bo bao tich",
+   "nhom": "T"
   },
   {
    "loai": "zenodo",
@@ -11902,10 +11940,11 @@
     "Danh mục"
    ],
    "ngay": "2026-11-17",
-   "doi": null,
+   "doi": "10.5281/zenodo.24867227",
    "tai_ve": null,
    "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/11/ai-chanh-tang-tap-11.html",
    "tep": "bai/2026-11-ai-chanh-tang-tap-11.html",
+   "files": 2,
    "tim": "[dai chanh tang] tap 11 bo bao tich danh muc",
    "nhom": "khac"
   },
