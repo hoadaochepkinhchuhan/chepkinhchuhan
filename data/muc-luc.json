@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-08T13:44+07:00",
+  "cap_nhat": "2026-12-09T02:56+07:00",
   "so_bai": 628,
-  "so_kinh": 557,
-  "so_quyen": 1781,
-  "so_doi": 591,
+  "so_kinh": 559,
+  "so_quyen": 1812,
+  "so_doi": 593,
   "blog_ok": true,
-  "dau_moc": "2026-12-07T20:33:41.568+07:00"
+  "dau_moc": "2026-12-08T23:20:49.156+07:00"
  },
  "muc": [
   {
@@ -5924,6 +5924,25 @@
    "khong_con_tren_blog": true
   },
   {
+   "loai": "zenodo",
+   "tieu_de": "T14N0439 佛說諸佛經 Phật Thuyết Kinh Chư Phật (01 quyển)",
+   "ma": "T14n0439",
+   "han": "佛說諸佛經",
+   "hv": "Phật Thuyết Kinh Chư Phật",
+   "quyen": 1,
+   "ngay": "2026-11-25",
+   "bo": [
+    "Bộ Kinh Tập"
+   ],
+   "doi": "10.5281/zenodo.24523028",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/24523028",
+   "tep": "bai/zenodo-24523028.html",
+   "files": 2,
+   "tim": "t14n0439 佛說諸佛經 phat thuyet kinh chu phat (01 quyen) bo kinh tap",
+   "nhom": "T"
+  },
+  {
    "loai": "bai",
    "tieu_de": "T14N0440 佛說佛名經 Phật Thuyết Kinh Phật Danh (12 quyển)",
    "ma": "T14n0440",
@@ -5942,6 +5961,25 @@
    "tim": "t14n0440 佛說佛名經 phat thuyet kinh phat danh (12 quyen) bo kinh tap",
    "nhom": "T",
    "khong_con_tren_blog": true
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T14N0441 佛說佛名經 Phật Thuyết Kinh Phật Danh (30 quyển)",
+   "ma": "T14n0441",
+   "han": "佛說佛名經",
+   "hv": "Phật Thuyết Kinh Phật Danh",
+   "quyen": 30,
+   "ngay": "2026-12-08",
+   "bo": [
+    "Bộ Kinh Tập"
+   ],
+   "doi": "10.5281/zenodo.24977566",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/24977566",
+   "tep": "bai/zenodo-24977566.html",
+   "files": 60,
+   "tim": "t14n0441 佛說佛名經 phat thuyet kinh phat danh (30 quyen) bo kinh tap",
+   "nhom": "T"
   },
   {
    "loai": "bai",
@@ -12020,7 +12058,7 @@
     "Danh mục"
    ],
    "ngay": "2026-11-18",
-   "doi": "10.5281/zenodo.24523028",
+   "doi": "10.5281/zenodo.24979200",
    "tai_ve": null,
    "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/11/ai-chanh-tang-tap-14.html",
    "tep": "bai/2026-11-ai-chanh-tang-tap-14.html",
