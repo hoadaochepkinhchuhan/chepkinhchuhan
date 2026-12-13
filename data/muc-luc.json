@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-12T17:30+07:00",
+  "cap_nhat": "2026-12-13T15:13+07:00",
   "so_bai": 628,
-  "so_kinh": 560,
-  "so_quyen": 1822,
-  "so_doi": 594,
+  "so_kinh": 564,
+  "so_quyen": 1826,
+  "so_doi": 598,
   "blog_ok": true,
-  "dau_moc": "2026-12-12T13:36:48.212+07:00"
+  "dau_moc": "2026-12-13T15:11:20.558+07:00"
  },
  "muc": [
   {
@@ -5861,6 +5861,82 @@
    "tep": "bai/zenodo-24865891.html",
    "files": 2,
    "tim": "t11n0315b 佛說普門品經 phat thuyet kinh pho mon pham (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0323 郁迦羅越問菩薩行經 Kinh Uất Ca La Việt Vấn Bồ Tát Hạnh (01 quyển)",
+   "ma": "T12n0323",
+   "han": "郁迦羅越問菩薩行經",
+   "hv": "Kinh Uất Ca La Việt Vấn Bồ Tát Hạnh",
+   "quyen": 1,
+   "ngay": "2026-12-13",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25144310",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25144310",
+   "tep": "bai/zenodo-25144310.html",
+   "files": 2,
+   "tim": "t12n0323 郁迦羅越問菩薩行經 kinh uat ca la viet van bo tat hanh (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0324 佛說幻士仁賢經 Phật Thuyết Kinh Huyễn Sĩ Nhân Hiền (01 quyển)",
+   "ma": "T12n0324",
+   "han": "佛說幻士仁賢經",
+   "hv": "Phật Thuyết Kinh Huyễn Sĩ Nhân Hiền",
+   "quyen": 1,
+   "ngay": "2026-12-13",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25140093",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25140093",
+   "tep": "bai/zenodo-25140093.html",
+   "files": 2,
+   "tim": "t12n0324 佛說幻士仁賢經 phat thuyet kinh huyen si nhan hien (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N325 佛說決定毘尼經 Phật Thuyết Kinh Quyết Định Tỳ Ni (01 quyển)",
+   "ma": "T12n0325",
+   "han": "佛說決定毘尼經",
+   "hv": "Phật Thuyết Kinh Quyết Định Tỳ Ni",
+   "quyen": 1,
+   "ngay": "2026-12-13",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25139420",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25139420",
+   "tep": "bai/zenodo-25139420.html",
+   "files": 2,
+   "tim": "t12n325 佛說決定毘尼經 phat thuyet kinh quyet dinh ty ni (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0333 佛說大乘日子王所問經 Phật Thuyết Kinh Đại Thừa Nhật Tử Vương Sở Vấn (01 quyển)",
+   "ma": "T12n0333",
+   "han": "佛說大乘日子王所問經",
+   "hv": "Phật Thuyết Kinh Đại Thừa Nhật Tử Vương Sở Vấn",
+   "quyen": 1,
+   "ngay": "2026-11-30",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.24669645",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/24669645",
+   "tep": "bai/zenodo-24669645.html",
+   "files": 2,
+   "tim": "t12n0333 佛說大乘日子王所問經 phat thuyet kinh dai thua nhat tu vuong so van (01 quyen) bo bao tich",
    "nhom": "T"
   },
   {
@@ -12017,7 +12093,7 @@
     "Danh mục"
    ],
    "ngay": "2026-11-17",
-   "doi": "10.5281/zenodo.24669645",
+   "doi": "10.5281/zenodo.25148018",
    "tai_ve": null,
    "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/11/ai-chanh-tang-tap-12-a.html",
    "tep": "bai/2026-11-ai-chanh-tang-tap-12-a.html",

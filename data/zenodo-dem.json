@@ -15188,5 +15188,77 @@
 "url": "https://zenodo.org/records/25018278/files/T03N0157%20%E6%82%B2%E8%8F%AF%E7%B6%93%20Kinh%20Bi%20Hoa%20%28Quy%E1%BB%83n%2009%29.pdf?download=1"
 }
 ]
+},
+"25148018": {
+"tieu_de": "T12N0322 法鏡經 Kinh Pháp Kính (01 quyển)",
+"ngay": "2026-12-13",
+"doi_chung": "10.5281/zenodo.25148017",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12n0322_001 - file âm.docx",
+"kb": 1162,
+"url": "https://zenodo.org/records/25148018/files/T12n0322_001%20-%20file%20%C3%A2m.docx?download=1"
+},
+{
+"ten": "T12N0322 法鏡經 Kinh Pháp Kính (01 quyển).pdf",
+"kb": 1842,
+"url": "https://zenodo.org/records/25148018/files/T12N0322%20%E6%B3%95%E9%8F%A1%E7%B6%93%20Kinh%20Ph%C3%A1p%20K%C3%ADnh%20%2801%20quy%E1%BB%83n%29.pdf?download=1"
+}
+]
+},
+"25144310": {
+"tieu_de": "T12N0323 郁迦羅越問菩薩行經 Kinh Uất Ca La Việt Vấn Bồ Tát Hạnh (01 quyển)",
+"ngay": "2026-12-13",
+"doi_chung": "10.5281/zenodo.25144309",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12N0323 郁迦羅越問菩薩行經 Kinh Uất Ca La Việt Vấn Bồ Tát Hạnh (01 quyển).pdf",
+"kb": 1707,
+"url": "https://zenodo.org/records/25144310/files/T12N0323%20%E9%83%81%E8%BF%A6%E7%BE%85%E8%B6%8A%E5%95%8F%E8%8F%A9%E8%96%A9%E8%A1%8C%E7%B6%93%20Kinh%20U%E1%BA%A5t%20Ca%20La%20Vi%E1%BB%87t%20V%E1%BA%A5n%20B%E1%BB%93%20T%C3%A1t%20H%E1%BA%A1nh%20%2801%20quy%E1%BB%83n%29.pdf?download=1"
+},
+{
+"ten": "T12n0323_001 - file âm.docx",
+"kb": 1148,
+"url": "https://zenodo.org/records/25144310/files/T12n0323_001%20-%20file%20%C3%A2m.docx?download=1"
+}
+]
+},
+"25140093": {
+"tieu_de": "T12N0324 佛說幻士仁賢經 Phật Thuyết Kinh Huyễn Sĩ Nhân Hiền (01 quyển)",
+"ngay": "2026-12-13",
+"doi_chung": "10.5281/zenodo.25140092",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12N0324 佛說幻士仁賢經 Phật Thuyết Kinh Huyễn Sĩ Nhân Hiền (01 quyển).pdf",
+"kb": 1516,
+"url": "https://zenodo.org/records/25140093/files/T12N0324%20%E4%BD%9B%E8%AA%AA%E5%B9%BB%E5%A3%AB%E4%BB%81%E8%B3%A2%E7%B6%93%20Ph%E1%BA%ADt%20Thuy%E1%BA%BFt%20Kinh%20Huy%E1%BB%85n%20S%C4%A9%20Nh%C3%A2n%20Hi%E1%BB%81n%20%2801%20quy%E1%BB%83n%29.pdf?download=1"
+},
+{
+"ten": "T12n0324_001 - file âm.docx",
+"kb": 1084,
+"url": "https://zenodo.org/records/25140093/files/T12n0324_001%20-%20file%20%C3%A2m.docx?download=1"
+}
+]
+},
+"25139420": {
+"tieu_de": "T12N325 佛說決定毘尼經 Phật Thuyết Kinh Quyết Định Tỳ Ni (01 quyển)",
+"ngay": "2026-12-13",
+"doi_chung": "10.5281/zenodo.25139419",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12n0325_001 - file âm.docx",
+"kb": 1044,
+"url": "https://zenodo.org/records/25139420/files/T12n0325_001%20-%20file%20%C3%A2m.docx?download=1"
+},
+{
+"ten": "T12N325 佛說決定毘尼經 Phật Thuyết Kinh Quyết Định Tỳ Ni (01 quyển).pdf",
+"kb": 1395,
+"url": "https://zenodo.org/records/25139420/files/T12N325%20%E4%BD%9B%E8%AA%AA%E6%B1%BA%E5%AE%9A%E6%AF%98%E5%B0%BC%E7%B6%93%20Ph%E1%BA%ADt%20Thuy%E1%BA%BFt%20Kinh%20Quy%E1%BA%BFt%20%C4%90%E1%BB%8Bnh%20T%E1%BB%B3%20Ni%20%2801%20quy%E1%BB%83n%29.pdf?download=1"
+}
+]
 }
 }
