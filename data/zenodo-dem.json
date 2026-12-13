@@ -15260,5 +15260,23 @@
 "url": "https://zenodo.org/records/25139420/files/T12N325%20%E4%BD%9B%E8%AA%AA%E6%B1%BA%E5%AE%9A%E6%AF%98%E5%B0%BC%E7%B6%93%20Ph%E1%BA%ADt%20Thuy%E1%BA%BFt%20Kinh%20Quy%E1%BA%BFt%20%C4%90%E1%BB%8Bnh%20T%E1%BB%B3%20Ni%20%2801%20quy%E1%BB%83n%29.pdf?download=1"
 }
 ]
+},
+"25148809": {
+"tieu_de": "T12N0373 後出阿彌陀佛偈 Hậu Xuất A Di Đà Phật Kệ (01 quyển)",
+"ngay": "2026-12-13",
+"doi_chung": "10.5281/zenodo.25148808",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12n0373_001 - file âm.docx",
+"kb": 938,
+"url": "https://zenodo.org/records/25148809/files/T12n0373_001%20-%20file%20%C3%A2m.docx?download=1"
+},
+{
+"ten": "T12N0373 後出阿彌陀佛偈 Hậu Xuất A Di Đà Phật Kệ (01 quyển).pdf",
+"kb": 624,
+"url": "https://zenodo.org/records/25148809/files/T12N0373%20%E5%BE%8C%E5%87%BA%E9%98%BF%E5%BD%8C%E9%99%80%E4%BD%9B%E5%81%88%20H%E1%BA%ADu%20Xu%E1%BA%A5t%20A%20Di%20%C4%90%C3%A0%20Ph%E1%BA%ADt%20K%E1%BB%87%20%2801%20quy%E1%BB%83n%29.pdf?download=1"
+}
+]
 }
 }
