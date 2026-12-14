@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-13T17:13+07:00",
+  "cap_nhat": "2026-12-14T08:56+07:00",
   "so_bai": 628,
-  "so_kinh": 565,
-  "so_quyen": 1827,
-  "so_doi": 599,
+  "so_kinh": 571,
+  "so_quyen": 1835,
+  "so_doi": 605,
   "blog_ok": true,
-  "dau_moc": "2026-12-13T15:49:47.562+07:00"
+  "dau_moc": "2026-12-13T22:17:39.390+07:00"
  },
  "muc": [
   {
@@ -5977,6 +5977,120 @@
    "tim": "t12n0366 佛說阿彌陀經 phat thuyet kinh a di da (01 quyen) bo bao tich",
    "nhom": "T",
    "khong_con_tren_blog": true
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0367 稱讚淨土佛攝受經 Kinh Xưng Tán Tịnh Độ Phật Nhiếp Thọ (01 quyển)",
+   "ma": "T12n0367",
+   "han": "稱讚淨土佛攝受經",
+   "hv": "Kinh Xưng Tán Tịnh Độ Phật Nhiếp Thọ",
+   "quyen": 1,
+   "ngay": "2026-12-13",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25158096",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25158096",
+   "tep": "bai/zenodo-25158096.html",
+   "files": 2,
+   "tim": "t12n0367 稱讚淨土佛攝受經 kinh xung tan tinh do phat nhiep tho (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0368 拔一切業障根本得生淨土神呪 Bạt Nhất Thiết Nghiệp Chướng Căn Bổn Đắc Sanh Tịnh Độ Thần Chú (01 quyển)",
+   "ma": "T12n0368",
+   "han": "拔一切業障根本得生淨土神呪",
+   "hv": "Bạt Nhất Thiết Nghiệp Chướng Căn Bổn Đắc Sanh Tịnh Độ Thần Chú",
+   "quyen": 1,
+   "ngay": "2026-12-13",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25157333",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25157333",
+   "tep": "bai/zenodo-25157333.html",
+   "files": 2,
+   "tim": "t12n0368 拔一切業障根本得生淨土神呪 bat nhat thiet nghiep chuong can bon dac sanh tinh do than chu (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0369 阿彌陀佛說呪 A Di Đà Phật Thuyết Chú (01 quyển)",
+   "ma": "T12n0369",
+   "han": "阿彌陀佛說呪",
+   "hv": "A Di Đà Phật Thuyết Chú",
+   "quyen": 1,
+   "ngay": "2026-12-13",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25156939",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25156939",
+   "tep": "bai/zenodo-25156939.html",
+   "files": 2,
+   "tim": "t12n0369 阿彌陀佛說呪 a di da phat thuyet chu (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0370 阿彌陀鼓音聲王陀羅尼經 Kinh A Di Đà Cổ Âm Thanh Vương Đà La Ni (01 quyển)",
+   "ma": "T12n0370",
+   "han": "阿彌陀鼓音聲王陀羅尼經",
+   "hv": "Kinh A Di Đà Cổ Âm Thanh Vương Đà La Ni",
+   "quyen": 1,
+   "ngay": "2026-12-13",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25156578",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25156578",
+   "tep": "bai/zenodo-25156578.html",
+   "files": 2,
+   "tim": "t12n0370 阿彌陀鼓音聲王陀羅尼經 kinh a di da co am thanh vuong da la ni (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0371 觀世音菩薩授記經 Kinh Quán Thế Âm Bồ Tát Thọ Ký (01 quyển)",
+   "ma": "T12n0371",
+   "han": "觀世音菩薩授記經",
+   "hv": "Kinh Quán Thế Âm Bồ Tát Thọ Ký",
+   "quyen": 1,
+   "ngay": "2026-12-13",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25156041",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25156041",
+   "tep": "bai/zenodo-25156041.html",
+   "files": 2,
+   "tim": "t12n0371 觀世音菩薩授記經 kinh quan the am bo tat tho ky (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0372 佛說如幻三摩地無量印法門經 Phật Thuyết Kinh Như Huyễn Tam Ma Địa Vô Lượng Ấn Pháp Môn (03 quyển)",
+   "ma": "T12n0372",
+   "han": "佛說如幻三摩地無量印法門經",
+   "hv": "Phật Thuyết Kinh Như Huyễn Tam Ma Địa Vô Lượng Ấn Pháp Môn",
+   "quyen": 3,
+   "ngay": "2026-12-13",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25154799",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25154799",
+   "tep": "bai/zenodo-25154799.html",
+   "files": 4,
+   "tim": "t12n0372 佛說如幻三摩地無量印法門經 phat thuyet kinh nhu huyen tam ma dia vo luong an phap mon (03 quyen) bo bao tich",
+   "nhom": "T"
   },
   {
    "loai": "zenodo",
