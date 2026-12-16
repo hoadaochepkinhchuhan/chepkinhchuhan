@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-16T16:11+07:00",
+  "cap_nhat": "2026-12-17T00:29+07:00",
   "so_bai": 628,
-  "so_kinh": 571,
-  "so_quyen": 1835,
-  "so_doi": 605,
+  "so_kinh": 572,
+  "so_quyen": 1836,
+  "so_doi": 606,
   "blog_ok": true,
-  "dau_moc": "2026-12-15T05:56:30.893+07:00"
+  "dau_moc": "2026-12-16T21:12:27.470+07:00"
  },
  "muc": [
   {
@@ -5956,6 +5956,25 @@
    "tep": "bai/zenodo-24704713.html",
    "files": 2,
    "tim": "t12n0343 佛說太子刷護經 phat thuyet kinh thai tu xoat ho (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0365 佛說觀無量壽佛經 Phật Thuyết Kinh Quán Vô Lượng Thọ Phật (01 quyển)",
+   "ma": "T12n0365",
+   "han": "佛說觀無量壽佛經",
+   "hv": "Phật Thuyết Kinh Quán Vô Lượng Thọ Phật",
+   "quyen": 1,
+   "ngay": "2026-12-16",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25292668",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25292668",
+   "tep": "bai/zenodo-25292668.html",
+   "files": 2,
+   "tim": "t12n0365 佛說觀無量壽佛經 phat thuyet kinh quan vo luong tho phat (01 quyen) bo bao tich",
    "nhom": "T"
   },
   {

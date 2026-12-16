@@ -15396,5 +15396,23 @@
 "url": "https://zenodo.org/records/25154799/files/T0372_003.docx?download=1"
 }
 ]
+},
+"25292668": {
+"tieu_de": "T12N0365 佛說觀無量壽佛經 Phật Thuyết Kinh Quán Vô Lượng Thọ Phật (01 quyển)",
+"ngay": "2026-12-16",
+"doi_chung": "10.5281/zenodo.25292667",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12N0365 佛說觀無量壽佛經 Phật Thuyết Kinh Quán Vô Lượng Thọ Phật (01 quyển).pdf",
+"kb": 1569,
+"url": "https://zenodo.org/records/25292668/files/T12N0365%20%E4%BD%9B%E8%AA%AA%E8%A7%80%E7%84%A1%E9%87%8F%E5%A3%BD%E4%BD%9B%E7%B6%93%20Ph%E1%BA%ADt%20Thuy%E1%BA%BFt%20Kinh%20Qu%C3%A1n%20V%C3%B4%20L%C6%B0%E1%BB%A3ng%20Th%E1%BB%8D%20Ph%E1%BA%ADt%20%2801%20quy%E1%BB%83n%29.pdf?download=1"
+},
+{
+"ten": "T12n0365_001 - file âm.docx",
+"kb": 1076,
+"url": "https://zenodo.org/records/25292668/files/T12n0365_001%20-%20file%20%C3%A2m.docx?download=1"
+}
+]
 }
 }
