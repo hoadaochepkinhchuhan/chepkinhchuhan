@@ -15414,5 +15414,23 @@
 "url": "https://zenodo.org/records/25292668/files/T12n0365_001%20-%20file%20%C3%A2m.docx?download=1"
 }
 ]
+},
+"25308658": {
+"tieu_de": "T12N0364 佛說大阿彌陀經 Phật Thuyết Kinh Đại A Di Đà (02 quyển)",
+"ngay": "2026-12-16",
+"doi_chung": "10.5281/zenodo.25308657",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12n0364 (02 quyển) - file âm.docx",
+"kb": 1354,
+"url": "https://zenodo.org/records/25308658/files/T12n0364%20%2802%20quy%E1%BB%83n%29%20-%20file%20%C3%A2m.docx?download=1"
+},
+{
+"ten": "T12N0364 佛說大阿彌陀經 Phật Thuyết Kinh Đại A Di Đà (02 quyển).pdf",
+"kb": 2330,
+"url": "https://zenodo.org/records/25308658/files/T12N0364%20%E4%BD%9B%E8%AA%AA%E5%A4%A7%E9%98%BF%E5%BD%8C%E9%99%80%E7%B6%93%20Ph%E1%BA%ADt%20Thuy%E1%BA%BFt%20Kinh%20%C4%90%E1%BA%A1i%20A%20Di%20%C4%90%C3%A0%20%2802%20quy%E1%BB%83n%29.pdf?download=1"
+}
+]
 }
 }

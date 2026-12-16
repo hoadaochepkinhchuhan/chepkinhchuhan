@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-17T00:29+07:00",
+  "cap_nhat": "2026-12-17T06:30+07:00",
   "so_bai": 628,
-  "so_kinh": 572,
-  "so_quyen": 1836,
-  "so_doi": 606,
+  "so_kinh": 573,
+  "so_quyen": 1838,
+  "so_doi": 607,
   "blog_ok": true,
-  "dau_moc": "2026-12-16T21:12:27.470+07:00"
+  "dau_moc": "2026-12-17T05:59:14.199+07:00"
  },
  "muc": [
   {
@@ -5956,6 +5956,25 @@
    "tep": "bai/zenodo-24704713.html",
    "files": 2,
    "tim": "t12n0343 佛說太子刷護經 phat thuyet kinh thai tu xoat ho (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0364 佛說大阿彌陀經 Phật Thuyết Kinh Đại A Di Đà (02 quyển)",
+   "ma": "T12n0364",
+   "han": "佛說大阿彌陀經",
+   "hv": "Phật Thuyết Kinh Đại A Di Đà",
+   "quyen": 2,
+   "ngay": "2026-12-16",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25308658",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25308658",
+   "tep": "bai/zenodo-25308658.html",
+   "files": 2,
+   "tim": "t12n0364 佛說大阿彌陀經 phat thuyet kinh dai a di da (02 quyen) bo bao tich",
    "nhom": "T"
   },
   {
