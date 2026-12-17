@@ -15460,5 +15460,28 @@
 "url": "https://zenodo.org/records/25318128/files/T0363_001.docx?download=1"
 }
 ]
+},
+"25326284": {
+"tieu_de": "T12N0362 佛說阿彌陀三耶三佛薩樓佛檀過度人道經 Phật Thuyết Kinh A Di Đà Tam Da Tam Phật Tát Lâu Phật Đàn Quá Độ Nhân Đạo (02 quyển)",
+"ngay": "2026-12-17",
+"doi_chung": "10.5281/zenodo.25326283",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12N0362 (file âm).pdf",
+"kb": 3189,
+"url": "https://zenodo.org/records/25326284/files/T12N0362%20%28file%20%C3%A2m%29.pdf?download=1"
+},
+{
+"ten": "T0362_002.docx",
+"kb": 1236,
+"url": "https://zenodo.org/records/25326284/files/T0362_002.docx?download=1"
+},
+{
+"ten": "T0362_001.docx",
+"kb": 1283,
+"url": "https://zenodo.org/records/25326284/files/T0362_001.docx?download=1"
+}
+]
 }
 }

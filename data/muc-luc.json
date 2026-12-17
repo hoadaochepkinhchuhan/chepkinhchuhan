@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-17T17:20+07:00",
+  "cap_nhat": "2026-12-17T23:43+07:00",
   "so_bai": 628,
-  "so_kinh": 574,
-  "so_quyen": 1841,
-  "so_doi": 608,
+  "so_kinh": 575,
+  "so_quyen": 1843,
+  "so_doi": 609,
   "blog_ok": true,
-  "dau_moc": "2026-12-17T13:56:54.185+07:00"
+  "dau_moc": "2026-12-17T19:32:11.155+07:00"
  },
  "muc": [
   {
@@ -5956,6 +5956,25 @@
    "tep": "bai/zenodo-24704713.html",
    "files": 2,
    "tim": "t12n0343 佛說太子刷護經 phat thuyet kinh thai tu xoat ho (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0362 佛說阿彌陀三耶三佛薩樓佛檀過度人道經 Phật Thuyết Kinh A Di Đà Tam Da Tam Phật Tát Lâu Phật Đàn Quá Độ Nhân Đạo (02 quyển)",
+   "ma": "T12n0362",
+   "han": "佛說阿彌陀三耶三佛薩樓佛檀過度人道經",
+   "hv": "Phật Thuyết Kinh A Di Đà Tam Da Tam Phật Tát Lâu Phật Đàn Quá Độ Nhân Đạo",
+   "quyen": 2,
+   "ngay": "2026-12-17",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25326284",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25326284",
+   "tep": "bai/zenodo-25326284.html",
+   "files": 3,
+   "tim": "t12n0362 佛說阿彌陀三耶三佛薩樓佛檀過度人道經 phat thuyet kinh a di da tam da tam phat tat lau phat dan qua do nhan dao (02 quyen) bo bao tich",
    "nhom": "T"
   },
   {
