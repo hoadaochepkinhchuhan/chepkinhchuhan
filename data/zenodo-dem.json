@@ -15432,5 +15432,33 @@
 "url": "https://zenodo.org/records/25308658/files/T12N0364%20%E4%BD%9B%E8%AA%AA%E5%A4%A7%E9%98%BF%E5%BD%8C%E9%99%80%E7%B6%93%20Ph%E1%BA%ADt%20Thuy%E1%BA%BFt%20Kinh%20%C4%90%E1%BA%A1i%20A%20Di%20%C4%90%C3%A0%20%2802%20quy%E1%BB%83n%29.pdf?download=1"
 }
 ]
+},
+"25318128": {
+"tieu_de": "T12N0363 佛說大乘無量壽莊嚴經 Phật Thuyết Kinh Đại Thừa Vô Lượng Thọ Trang Nghiêm (03 quyển)",
+"ngay": "2026-12-17",
+"doi_chung": "10.5281/zenodo.25318127",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T0363_003.docx",
+"kb": 1036,
+"url": "https://zenodo.org/records/25318128/files/T0363_003.docx?download=1"
+},
+{
+"ten": "T0363_002.docx",
+"kb": 1039,
+"url": "https://zenodo.org/records/25318128/files/T0363_002.docx?download=1"
+},
+{
+"ten": "T12N0363 佛說大乘無量壽莊嚴經 (file âm).pdf",
+"kb": 1821,
+"url": "https://zenodo.org/records/25318128/files/T12N0363%20%E4%BD%9B%E8%AA%AA%E5%A4%A7%E4%B9%98%E7%84%A1%E9%87%8F%E5%A3%BD%E8%8E%8A%E5%9A%B4%E7%B6%93%20%28file%20%C3%A2m%29.pdf?download=1"
+},
+{
+"ten": "T0363_001.docx",
+"kb": 1031,
+"url": "https://zenodo.org/records/25318128/files/T0363_001.docx?download=1"
+}
+]
 }
 }
