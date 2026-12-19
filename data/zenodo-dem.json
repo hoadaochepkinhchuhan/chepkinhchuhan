@@ -15483,5 +15483,53 @@
 "url": "https://zenodo.org/records/25326284/files/T0362_001.docx?download=1"
 }
 ]
+},
+"25403704": {
+"tieu_de": "T12N0361 佛說無量清淨平等覺經 Phật Thuyết Kinh Vô Lượng Thanh Tịnh Bình Đẳng Giác (04 quyển)",
+"ngay": "2026-12-19",
+"doi_chung": "10.5281/zenodo.25403703",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12N0361 佛說無量清淨平等覺經 (Quyển 03).pdf",
+"kb": 1596,
+"url": "https://zenodo.org/records/25403704/files/T12N0361%20%E4%BD%9B%E8%AA%AA%E7%84%A1%E9%87%8F%E6%B8%85%E6%B7%A8%E5%B9%B3%E7%AD%89%E8%A6%BA%E7%B6%93%20%28Quy%E1%BB%83n%2003%29.pdf?download=1"
+},
+{
+"ten": "T12N0361 佛說無量清淨平等覺經 (Quyển 02).pdf",
+"kb": 1482,
+"url": "https://zenodo.org/records/25403704/files/T12N0361%20%E4%BD%9B%E8%AA%AA%E7%84%A1%E9%87%8F%E6%B8%85%E6%B7%A8%E5%B9%B3%E7%AD%89%E8%A6%BA%E7%B6%93%20%28Quy%E1%BB%83n%2002%29.pdf?download=1"
+},
+{
+"ten": "T12N0361 佛說無量清淨平等覺經 (Quyển 01).pdf",
+"kb": 1501,
+"url": "https://zenodo.org/records/25403704/files/T12N0361%20%E4%BD%9B%E8%AA%AA%E7%84%A1%E9%87%8F%E6%B8%85%E6%B7%A8%E5%B9%B3%E7%AD%89%E8%A6%BA%E7%B6%93%20%28Quy%E1%BB%83n%2001%29.pdf?download=1"
+},
+{
+"ten": "T0361_002.docx",
+"kb": 1069,
+"url": "https://zenodo.org/records/25403704/files/T0361_002.docx?download=1"
+},
+{
+"ten": "T0361_004.docx",
+"kb": 1021,
+"url": "https://zenodo.org/records/25403704/files/T0361_004.docx?download=1"
+},
+{
+"ten": "T12N0361 佛說無量清淨平等覺經 (Quyển 04).pdf",
+"kb": 1441,
+"url": "https://zenodo.org/records/25403704/files/T12N0361%20%E4%BD%9B%E8%AA%AA%E7%84%A1%E9%87%8F%E6%B8%85%E6%B7%A8%E5%B9%B3%E7%AD%89%E8%A6%BA%E7%B6%93%20%28Quy%E1%BB%83n%2004%29.pdf?download=1"
+},
+{
+"ten": "T0361_003.docx",
+"kb": 1049,
+"url": "https://zenodo.org/records/25403704/files/T0361_003.docx?download=1"
+},
+{
+"ten": "T0361_001.docx",
+"kb": 1041,
+"url": "https://zenodo.org/records/25403704/files/T0361_001.docx?download=1"
+}
+]
 }
 }

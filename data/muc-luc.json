@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-19T06:40+07:00",
+  "cap_nhat": "2026-12-19T10:29+07:00",
   "so_bai": 628,
-  "so_kinh": 575,
-  "so_quyen": 1843,
-  "so_doi": 609,
+  "so_kinh": 576,
+  "so_quyen": 1847,
+  "so_doi": 610,
   "blog_ok": true,
-  "dau_moc": "2026-12-17T19:32:11.155+07:00"
+  "dau_moc": "2026-12-19T10:09:24.913+07:00"
  },
  "muc": [
   {
@@ -5956,6 +5956,25 @@
    "tep": "bai/zenodo-24704713.html",
    "files": 2,
    "tim": "t12n0343 佛說太子刷護經 phat thuyet kinh thai tu xoat ho (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0361 佛說無量清淨平等覺經 Phật Thuyết Kinh Vô Lượng Thanh Tịnh Bình Đẳng Giác (04 quyển)",
+   "ma": "T12n0361",
+   "han": "佛說無量清淨平等覺經",
+   "hv": "Phật Thuyết Kinh Vô Lượng Thanh Tịnh Bình Đẳng Giác",
+   "quyen": 4,
+   "ngay": "2026-12-19",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25403704",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25403704",
+   "tep": "bai/zenodo-25403704.html",
+   "files": 8,
+   "tim": "t12n0361 佛說無量清淨平等覺經 phat thuyet kinh vo luong thanh tinh binh dang giac (04 quyen) bo bao tich",
    "nhom": "T"
   },
   {
