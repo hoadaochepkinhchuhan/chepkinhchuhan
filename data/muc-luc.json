@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-20T05:59+07:00",
+  "cap_nhat": "2026-12-20T22:11+07:00",
   "so_bai": 628,
-  "so_kinh": 579,
-  "so_quyen": 1855,
-  "so_doi": 613,
+  "so_kinh": 590,
+  "so_quyen": 1873,
+  "so_doi": 624,
   "blog_ok": true,
-  "dau_moc": "2026-12-19T11:46:37.272+07:00"
+  "dau_moc": "2026-12-20T22:08:05.658+07:00"
  },
  "muc": [
   {
@@ -5956,6 +5956,215 @@
    "tep": "bai/zenodo-24704713.html",
    "files": 2,
    "tim": "t12n0343 佛說太子刷護經 phat thuyet kinh thai tu xoat ho (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0347 大乘顯識經 Kinh Đại Thừa Hiển Thức (02 quyển)",
+   "ma": "T12n0347",
+   "han": "大乘顯識經",
+   "hv": "Kinh Đại Thừa Hiển Thức",
+   "quyen": 2,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25455033",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25455033",
+   "tep": "bai/zenodo-25455033.html",
+   "files": 3,
+   "tim": "t12n0347 大乘顯識經 kinh dai thua hien thuc (02 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0348 佛說大乘方等要慧經 Phật Thuyết Kinh Đại Thừa Phương Đẳng Yếu Tuệ (01 quyển)",
+   "ma": "T12n0348",
+   "han": "佛說大乘方等要慧經",
+   "hv": "Phật Thuyết Kinh Đại Thừa Phương Đẳng Yếu Tuệ",
+   "quyen": 1,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25454668",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25454668",
+   "tep": "bai/zenodo-25454668.html",
+   "files": 2,
+   "tim": "t12n0348 佛說大乘方等要慧經 phat thuyet kinh dai thua phuong dang yeu tue (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0349 彌勒菩薩所問本願經 Kinh Di Lặc Bồ Tát Sở Vấn Bổn Nguyện (01 quyển)",
+   "ma": "T12n0349",
+   "han": "彌勒菩薩所問本願經",
+   "hv": "Kinh Di Lặc Bồ Tát Sở Vấn Bổn Nguyện",
+   "quyen": 1,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25454337",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25454337",
+   "tep": "bai/zenodo-25454337.html",
+   "files": 2,
+   "tim": "t12n0349 彌勒菩薩所問本願經 kinh di lac bo tat so van bon nguyen (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0350 佛說遺日摩尼寶經 Phật Thuyết Kinh Di Nhật Ma Ni Bảo (01 quyển)",
+   "ma": "T12n0350",
+   "han": "佛說遺日摩尼寶經",
+   "hv": "Phật Thuyết Kinh Di Nhật Ma Ni Bảo",
+   "quyen": 1,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25454064",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25454064",
+   "tep": "bai/zenodo-25454064.html",
+   "files": 2,
+   "tim": "t12n0350 佛說遺日摩尼寶經 phat thuyet kinh di nhat ma ni bao (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0351 佛說摩訶衍寶嚴經 Phật Thuyết Kinh Ma Ha Diễn Bảo Nghiêm (01 quyển)",
+   "ma": "T12n0351",
+   "han": "佛說摩訶衍寶嚴經",
+   "hv": "Phật Thuyết Kinh Ma Ha Diễn Bảo Nghiêm",
+   "quyen": 1,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25453623",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25453623",
+   "tep": "bai/zenodo-25453623.html",
+   "files": 2,
+   "tim": "t12n0351 佛說摩訶衍寶嚴經 phat thuyet kinh ma ha dien bao nghiem (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0352 佛說大迦葉問大寶積正法經 Phật Thuyết Kinh Đại Ca Diếp Vấn Đại Bảo Tích Chánh Pháp (05 quyển)",
+   "ma": "T12n0352",
+   "han": "佛說大迦葉問大寶積正法經",
+   "hv": "Phật Thuyết Kinh Đại Ca Diếp Vấn Đại Bảo Tích Chánh Pháp",
+   "quyen": 5,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25452926",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25452926",
+   "tep": "bai/zenodo-25452926.html",
+   "files": 10,
+   "tim": "t12n0352 佛說大迦葉問大寶積正法經 phat thuyet kinh dai ca diep van dai bao tich chanh phap (05 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0353 勝鬘師子吼一乘大方便方廣經 Kinh Thắng Man Sư Tử Hống Nhất Thừa Đại Phương Tiện Phương Quảng (01 quyển)",
+   "ma": "T12n0353",
+   "han": "勝鬘師子吼一乘大方便方廣經",
+   "hv": "Kinh Thắng Man Sư Tử Hống Nhất Thừa Đại Phương Tiện Phương Quảng",
+   "quyen": 1,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25452438",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25452438",
+   "tep": "bai/zenodo-25452438.html",
+   "files": 2,
+   "tim": "t12n0353 勝鬘師子吼一乘大方便方廣經 kinh thang man su tu hong nhat thua dai phuong tien phuong quang (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0354 毘耶娑問經 Kinh Tỳ Da Sa Vấn (02 quyển)",
+   "ma": "T12n0354",
+   "han": "毘耶娑問經",
+   "hv": "Kinh Tỳ Da Sa Vấn",
+   "quyen": 2,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25451898",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25451898",
+   "tep": "bai/zenodo-25451898.html",
+   "files": 3,
+   "tim": "t12n0354 毘耶娑問經 kinh ty da sa van (02 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0355 入法界體性經 Kinh Nhập Pháp Giới Thể Tánh (01 quyển)",
+   "ma": "T12n0355",
+   "han": "入法界體性經",
+   "hv": "Kinh Nhập Pháp Giới Thể Tánh",
+   "quyen": 1,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25451542",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25451542",
+   "tep": "bai/zenodo-25451542.html",
+   "files": 2,
+   "tim": "t12n0355 入法界體性經 kinh nhap phap gioi the tanh (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0356 佛說寶積三昧文殊師利菩薩問法身經 Phật Thuyết Kinh Bảo Tích Tam Muội Văn Thù Sư Lợi Bồ Tát Vấn Pháp Thân (01 quyển)",
+   "ma": "T12n0356",
+   "han": "佛說寶積三昧文殊師利菩薩問法身經",
+   "hv": "Phật Thuyết Kinh Bảo Tích Tam Muội Văn Thù Sư Lợi Bồ Tát Vấn Pháp Thân",
+   "quyen": 1,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25451088",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25451088",
+   "tep": "bai/zenodo-25451088.html",
+   "files": 2,
+   "tim": "t12n0356 佛說寶積三昧文殊師利菩薩問法身經 phat thuyet kinh bao tich tam muoi van thu su loi bo tat van phap than (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0357 如來莊嚴智慧光明入一切佛境界經 Kinh Như Lai Trang Nghiêm Trí Tuệ Quang Minh Nhập Nhất Thiết Phật Cảnh Giới Kinh (02 quyển)",
+   "ma": "T12n0357",
+   "han": "如來莊嚴智慧光明入一切佛境界經",
+   "hv": "Kinh Như Lai Trang Nghiêm Trí Tuệ Quang Minh Nhập Nhất Thiết Phật Cảnh Giới Kinh",
+   "quyen": 2,
+   "ngay": "2026-12-20",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25450757",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25450757",
+   "tep": "bai/zenodo-25450757.html",
+   "files": 3,
+   "tim": "t12n0357 如來莊嚴智慧光明入一切佛境界經 kinh nhu lai trang nghiem tri tue quang minh nhap nhat thiet phat canh gioi kinh (02 quyen) bo bao tich",
    "nhom": "T"
   },
   {
