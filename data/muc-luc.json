@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-22T09:06+07:00",
+  "cap_nhat": "2026-12-22T14:04+07:00",
   "so_bai": 628,
-  "so_kinh": 590,
-  "so_quyen": 1873,
-  "so_doi": 624,
+  "so_kinh": 593,
+  "so_quyen": 1880,
+  "so_doi": 627,
   "blog_ok": true,
-  "dau_moc": "2026-12-20T22:08:05.658+07:00"
+  "dau_moc": "2026-12-22T10:10:05.359+07:00"
  },
  "muc": [
   {
@@ -5956,6 +5956,63 @@
    "tep": "bai/zenodo-24704713.html",
    "files": 2,
    "tim": "t12n0343 佛說太子刷護經 phat thuyet kinh thai tu xoat ho (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0344 佛說太子和休經 Phật Thuyết Kinh Thái Tử Hòa Hưu (01 quyển)",
+   "ma": "T12n0344",
+   "han": "佛說太子和休經",
+   "hv": "Phật Thuyết Kinh Thái Tử Hòa Hưu",
+   "quyen": 1,
+   "ngay": "2026-12-22",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25511423",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25511423",
+   "tep": "bai/zenodo-25511423.html",
+   "files": 2,
+   "tim": "t12n0344 佛說太子和休經 phat thuyet kinh thai tu hoa huu (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0345 慧上菩薩問大善權經 Kinh Huệ Thượng Bồ Tát Vấn Đại Thiện Quyền (02 quyển)",
+   "ma": "T12n0345",
+   "han": "慧上菩薩問大善權經",
+   "hv": "Kinh Huệ Thượng Bồ Tát Vấn Đại Thiện Quyền",
+   "quyen": 2,
+   "ngay": "2026-12-22",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25511008",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25511008",
+   "tep": "bai/zenodo-25511008.html",
+   "files": 3,
+   "tim": "t12n0345 慧上菩薩問大善權經 kinh hue thuong bo tat van dai thien quyen (02 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0346 佛說大方廣善巧方便經 Phật Thuyết Kinh Đại Phương Quảng Thiện Xảo Phương Tiện (04 quyển)",
+   "ma": "T12n0346",
+   "han": "佛說大方廣善巧方便經",
+   "hv": "Phật Thuyết Kinh Đại Phương Quảng Thiện Xảo Phương Tiện",
+   "quyen": 4,
+   "ngay": "2026-12-22",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25510836",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25510836",
+   "tep": "bai/zenodo-25510836.html",
+   "files": 8,
+   "tim": "t12n0346 佛說大方廣善巧方便經 phat thuyet kinh dai phuong quang thien xao phuong tien (04 quyen) bo bao tich",
    "nhom": "T"
   },
   {
