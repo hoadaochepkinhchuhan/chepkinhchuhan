@@ -15972,5 +15972,28 @@
 "url": "https://zenodo.org/records/25510836/files/T12N0346%20%E4%BD%9B%E8%AA%AA%E5%A4%A7%E6%96%B9%E5%BB%A3%E5%96%84%E5%B7%A7%E6%96%B9%E4%BE%BF%E7%B6%93%20%28Quy%E1%BB%83n%2001%29.pdf?download=1"
 }
 ]
+},
+"25530452": {
+"tieu_de": "T12N0342 佛說如幻三昧經 Phật Thuyết Kinh Như Huyễn Tam Muội (02 quyển)",
+"ngay": "2026-12-22",
+"doi_chung": "10.5281/zenodo.25530451",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T12N0342 佛說如幻三昧經 Phật Thuyết Kinh Như Huyễn Tam Muội (02 quyển).pdf",
+"kb": 3395,
+"url": "https://zenodo.org/records/25530452/files/T12N0342%20%E4%BD%9B%E8%AA%AA%E5%A6%82%E5%B9%BB%E4%B8%89%E6%98%A7%E7%B6%93%20Ph%E1%BA%ADt%20Thuy%E1%BA%BFt%20Kinh%20Nh%C6%B0%20Huy%E1%BB%85n%20Tam%20Mu%E1%BB%99i%20%2802%20quy%E1%BB%83n%29.pdf?download=1"
+},
+{
+"ten": "T0342_001.docx",
+"kb": 1237,
+"url": "https://zenodo.org/records/25530452/files/T0342_001.docx?download=1"
+},
+{
+"ten": "T0342_002.docx",
+"kb": 1213,
+"url": "https://zenodo.org/records/25530452/files/T0342_002.docx?download=1"
+}
+]
 }
 }
