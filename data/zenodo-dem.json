@@ -15995,5 +15995,66 @@
 "url": "https://zenodo.org/records/25530452/files/T0342_002.docx?download=1"
 }
 ]
+},
+"25572606": {
+"tieu_de": "T12N0340 文殊師利所說不思議佛境界經 Kinh Văn Thù Sư Lợi Sở Kinh Bất Tư Nghì Phật Cảnh Giới (02 quyển)",
+"ngay": "2026-12-23",
+"doi_chung": "10.5281/zenodo.25572605",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T0340_001.docx",
+"kb": 979,
+"url": "https://zenodo.org/records/25572606/files/T0340_001.docx?download=1"
+},
+{
+"ten": "T0340_002.docx",
+"kb": 1000,
+"url": "https://zenodo.org/records/25572606/files/T0340_002.docx?download=1"
+},
+{
+"ten": "T12N0340 文殊師利所說不思議佛境界經 (file âm).pdf",
+"kb": 1726,
+"url": "https://zenodo.org/records/25572606/files/T12N0340%20%E6%96%87%E6%AE%8A%E5%B8%AB%E5%88%A9%E6%89%80%E8%AA%AA%E4%B8%8D%E6%80%9D%E8%AD%B0%E4%BD%9B%E5%A2%83%E7%95%8C%E7%B6%93%20%28file%20%C3%A2m%29.pdf?download=1"
+}
+]
+},
+"25571540": {
+"tieu_de": "T12N0341 聖善住意天子所問經 Kinh Thánh Thiện Trụ Ý Thiên Tử Sở Vấn (03 quyển)",
+"ngay": "2026-12-23",
+"doi_chung": "10.5281/zenodo.25571539",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T0341_002.docx",
+"kb": 1153,
+"url": "https://zenodo.org/records/25571540/files/T0341_002.docx?download=1"
+},
+{
+"ten": "T0341_001.docx",
+"kb": 1153,
+"url": "https://zenodo.org/records/25571540/files/T0341_001.docx?download=1"
+},
+{
+"ten": "T0341_003.docx",
+"kb": 1134,
+"url": "https://zenodo.org/records/25571540/files/T0341_003.docx?download=1"
+},
+{
+"ten": "T12N0341 聖善住意天子所問經 Kinh Thánh Thiện Trụ Ý Thiên Tử Sở Vấn (Quyển trung).pdf",
+"kb": 1470,
+"url": "https://zenodo.org/records/25571540/files/T12N0341%20%E8%81%96%E5%96%84%E4%BD%8F%E6%84%8F%E5%A4%A9%E5%AD%90%E6%89%80%E5%95%8F%E7%B6%93%20Kinh%20Th%C3%A1nh%20Thi%E1%BB%87n%20Tr%E1%BB%A5%20%C3%9D%20Thi%C3%AAn%20T%E1%BB%AD%20S%E1%BB%9F%20V%E1%BA%A5n%20%28Quy%E1%BB%83n%20trung%29.pdf?download=1"
+},
+{
+"ten": "T12N0341 聖善住意天子所問經 Kinh Thánh Thiện Trụ Ý Thiên Tử Sở Vấn (Quyển thượng).pdf",
+"kb": 1499,
+"url": "https://zenodo.org/records/25571540/files/T12N0341%20%E8%81%96%E5%96%84%E4%BD%8F%E6%84%8F%E5%A4%A9%E5%AD%90%E6%89%80%E5%95%8F%E7%B6%93%20Kinh%20Th%C3%A1nh%20Thi%E1%BB%87n%20Tr%E1%BB%A5%20%C3%9D%20Thi%C3%AAn%20T%E1%BB%AD%20S%E1%BB%9F%20V%E1%BA%A5n%20%28Quy%E1%BB%83n%20th%C6%B0%E1%BB%A3ng%29.pdf?download=1"
+},
+{
+"ten": "T12N0341 聖善住意天子所問經 Kinh Thánh Thiện Trụ Ý Thiên Tử Sở Vấn (Quyển hạ).pdf",
+"kb": 1452,
+"url": "https://zenodo.org/records/25571540/files/T12N0341%20%E8%81%96%E5%96%84%E4%BD%8F%E6%84%8F%E5%A4%A9%E5%AD%90%E6%89%80%E5%95%8F%E7%B6%93%20Kinh%20Th%C3%A1nh%20Thi%E1%BB%87n%20Tr%E1%BB%A5%20%C3%9D%20Thi%C3%AAn%20T%E1%BB%AD%20S%E1%BB%9F%20V%E1%BA%A5n%20%28Quy%E1%BB%83n%20h%E1%BA%A1%29.pdf?download=1"
+}
+]
 }
 }
