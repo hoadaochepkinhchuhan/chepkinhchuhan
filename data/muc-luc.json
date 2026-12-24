@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-24T07:15+07:00",
+  "cap_nhat": "2026-12-24T18:17+07:00",
   "so_bai": 628,
-  "so_kinh": 596,
-  "so_quyen": 1887,
-  "so_doi": 630,
+  "so_kinh": 602,
+  "so_quyen": 1893,
+  "so_doi": 636,
   "blog_ok": true,
-  "dau_moc": "2026-12-23T22:34:52.025+07:00"
+  "dau_moc": "2026-12-24T18:08:47.974+07:00"
  },
  "muc": [
   {
@@ -5937,6 +5937,120 @@
    "tep": "bai/zenodo-24669645.html",
    "files": 2,
    "tim": "t12n0333 佛說大乘日子王所問經 phat thuyet kinh dai thua nhat tu vuong so van (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0334 佛說須摩提菩薩經 Phật Thuyết Kinh Tu Ma Đề Bồ Tát (01 quyển)",
+   "ma": "T12n0334",
+   "han": "佛說須摩提菩薩經",
+   "hv": "Phật Thuyết Kinh Tu Ma Đề Bồ Tát",
+   "quyen": 1,
+   "ngay": "2026-12-24",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25598451",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25598451",
+   "tep": "bai/zenodo-25598451.html",
+   "files": 2,
+   "tim": "t12n0334 佛說須摩提菩薩經 phat thuyet kinh tu ma de bo tat (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0335 佛說須摩提菩薩經 Phật Thuyết Kinh Tu Ma Đề Bồ Tát (01 quyển)",
+   "ma": "T12n0335",
+   "han": "佛說須摩提菩薩經",
+   "hv": "Phật Thuyết Kinh Tu Ma Đề Bồ Tát",
+   "quyen": 1,
+   "ngay": "2026-12-24",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25596030",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25596030",
+   "tep": "bai/zenodo-25596030.html",
+   "files": 2,
+   "tim": "t12n0335 佛說須摩提菩薩經 phat thuyet kinh tu ma de bo tat (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0336 須摩提經 Kinh Tu Ma Đề (01 quyển)",
+   "ma": "T12n0336",
+   "han": "須摩提經",
+   "hv": "Kinh Tu Ma Đề",
+   "quyen": 1,
+   "ngay": "2026-12-24",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25593971",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25593971",
+   "tep": "bai/zenodo-25593971.html",
+   "files": 2,
+   "tim": "t12n0336 須摩提經 kinh tu ma de (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0337 佛說阿闍貰王女阿術達菩薩經 Phật Thuyết Kinh A Xà Thế Vương Nữ A Thuật Đạt Bồ Tát (01 quyển)",
+   "ma": "T12n0337",
+   "han": "佛說阿闍貰王女阿術達菩薩經",
+   "hv": "Phật Thuyết Kinh A Xà Thế Vương Nữ A Thuật Đạt Bồ Tát",
+   "quyen": 1,
+   "ngay": "2026-12-24",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25593368",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25593368",
+   "tep": "bai/zenodo-25593368.html",
+   "files": 2,
+   "tim": "t12n0337 佛說阿闍貰王女阿術達菩薩經 phat thuyet kinh a xa the vuong nu a thuat dat bo tat (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0338 佛說離垢施女經 Phật Thuyết Kinh Ly Cấu Thí Nữ (01 quyển)",
+   "ma": "T12n0338",
+   "han": "佛說離垢施女經",
+   "hv": "Phật Thuyết Kinh Ly Cấu Thí Nữ",
+   "quyen": 1,
+   "ngay": "2026-12-24",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25592706",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25592706",
+   "tep": "bai/zenodo-25592706.html",
+   "files": 2,
+   "tim": "t12n0338 佛說離垢施女經 phat thuyet kinh ly cau thi nu (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0339 得無垢女經 Kinh Đắc Vô Cấu Nữ (01 quyển)",
+   "ma": "T12n0339",
+   "han": "得無垢女經",
+   "hv": "Kinh Đắc Vô Cấu Nữ",
+   "quyen": 1,
+   "ngay": "2026-12-24",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25592354",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25592354",
+   "tep": "bai/zenodo-25592354.html",
+   "files": 2,
+   "tim": "t12n0339 得無垢女經 kinh dac vo cau nu (01 quyen) bo bao tich",
    "nhom": "T"
   },
   {
