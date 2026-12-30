@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-30T08:19+07:00",
+  "cap_nhat": "2026-12-30T16:50+07:00",
   "so_bai": 628,
-  "so_kinh": 602,
-  "so_quyen": 1893,
-  "so_doi": 636,
+  "so_kinh": 603,
+  "so_quyen": 1894,
+  "so_doi": 637,
   "blog_ok": true,
-  "dau_moc": "2026-12-29T21:23:28.253+07:00"
+  "dau_moc": "2026-12-30T14:54:14.516+07:00"
  },
  "muc": [
   {
@@ -11986,6 +11986,26 @@
    "tim": "五百名觀世音經 kinh ngu bach danh quan the am (01 quyen) danh muc khac",
    "nhom": "dmk",
    "khong_con_tren_blog": true
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "初等佛學教科書 Sơ Đẳng Phật Học Giáo Khoa Thư (01 quyển)",
+   "ma": null,
+   "han": "初等佛學教科書",
+   "hv": "Sơ Đẳng Phật Học Giáo Khoa Thư",
+   "quyen": 1,
+   "ma_phu": null,
+   "ngay": "2026-12-30",
+   "bo": [
+    "Danh mục khác"
+   ],
+   "doi": "10.5281/zenodo.25782070",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25782070",
+   "tep": "bai/zenodo-25782070.html",
+   "files": 3,
+   "tim": "初等佛學教科書 so dang phat hoc giao khoa thu (01 quyen) danh muc khac",
+   "nhom": "dmk"
   },
   {
    "loai": "bai",
