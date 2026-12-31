@@ -1,9 +1,9 @@
 {
  "tong": {
-  "cap_nhat": "2026-12-31T08:00+07:00",
-  "so_bai": 628,
-  "so_kinh": 604,
-  "so_quyen": 1895,
+  "cap_nhat": "2026-12-31T08:08+07:00",
+  "so_bai": 624,
+  "so_kinh": 605,
+  "so_quyen": 1896,
   "so_doi": 638,
   "blog_ok": true,
   "dau_moc": "2026-12-31T04:29:16.428+07:00"
@@ -5827,6 +5827,25 @@
   },
   {
    "loai": "zenodo",
+   "tieu_de": "T11N0314 佛說大乘十法經 Phật Thuyết Kinh Đại Thừa Thập Pháp (01 quyển)",
+   "ma": "T11n0314",
+   "han": "佛說大乘十法經",
+   "hv": "Phật Thuyết Kinh Đại Thừa Thập Pháp",
+   "quyen": 1,
+   "ngay": "2026-12-05",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.24867227",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/24867227",
+   "tep": "bai/zenodo-24867227.html",
+   "files": 2,
+   "tim": "t11n0314 佛說大乘十法經 phat thuyet kinh dai thua thap phap (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
    "tieu_de": "T11N0315a 佛說普門品經 Phật Thuyết Kinh Phổ Môn Phẩm (01 quyển)",
    "ma": "T11n0315a",
    "han": "佛說普門品經",
@@ -5861,6 +5880,25 @@
    "tep": "bai/zenodo-24865891.html",
    "files": 2,
    "tim": "t11n0315b 佛說普門品經 phat thuyet kinh pho mon pham (01 quyen) bo bao tich",
+   "nhom": "T"
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T12N0322 法鏡經 Kinh Pháp Kính (01 quyển)",
+   "ma": "T12n0322",
+   "han": "法鏡經",
+   "hv": "Kinh Pháp Kính",
+   "quyen": 1,
+   "ngay": "2026-12-13",
+   "bo": [
+    "Bộ Bảo Tích"
+   ],
+   "doi": "10.5281/zenodo.25148018",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25148018",
+   "tep": "bai/zenodo-25148018.html",
+   "files": 2,
+   "tim": "t12n0322 法鏡經 kinh phap kinh (01 quyen) bo bao tich",
    "nhom": "T"
   },
   {
@@ -6739,6 +6777,25 @@
    "tim": "t13n0412 地藏菩薩本願經 kinh dia tang bo tat bon nguyen (02 quyen) bo dai tap",
    "nhom": "T",
    "khong_con_tren_blog": true
+  },
+  {
+   "loai": "zenodo",
+   "tieu_de": "T14N0429 佛說八部佛名經 Phật Thuyết Kinh Bát Bộ Phật Danh (01 quyển)",
+   "ma": "T14n0429",
+   "han": "佛說八部佛名經",
+   "hv": "Phật Thuyết Kinh Bát Bộ Phật Danh",
+   "quyen": 1,
+   "ngay": "2026-12-08",
+   "bo": [
+    "Bộ Kinh Tập"
+   ],
+   "doi": "10.5281/zenodo.24979200",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/24979200",
+   "tep": "bai/zenodo-24979200.html",
+   "files": 2,
+   "tim": "t14n0429 佛說八部佛名經 phat thuyet kinh bat bo phat danh (01 quyen) bo kinh tap",
+   "nhom": "T"
   },
   {
    "loai": "zenodo",
@@ -10611,24 +10668,23 @@
    "khong_con_tren_blog": true
   },
   {
-   "loai": "bai",
+   "loai": "zenodo",
    "tieu_de": "T85N2865 護身命經 Kinh Hộ Thân Mạng (01 quyển)",
    "ma": "T85n2865",
    "han": "護身命經",
    "hv": "Kinh Hộ Thân Mạng",
    "quyen": 1,
+   "ngay": "2026-12-29",
    "bo": [
     "Bộ Nghi Tợ"
    ],
-   "ngay": "2026-06-18",
-   "doi": "10.5281/zenodo.22053777",
-   "tai_ve": "https://drive.google.com/drive/folders/11sLlCoD_bRxkuG80bBUsEdg2vKO3GkU8?usp=drive_link",
-   "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/06/t85n2865-kinh-ho-than-mang-01-quyen.html",
-   "tep": "bai/2026-06-t85n2865-kinh-ho-than-mang-01-quyen.html",
+   "doi": "10.5281/zenodo.25740357",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25740357",
+   "tep": "bai/zenodo-25740357.html",
    "files": 2,
    "tim": "t85n2865 護身命經 kinh ho than mang (01 quyen) bo nghi to",
-   "nhom": "T",
-   "khong_con_tren_blog": true
+   "nhom": "T"
   },
   {
    "loai": "bai",
@@ -11927,25 +11983,6 @@
    "nhom": "dmk"
   },
   {
-   "loai": "zenodo",
-   "tieu_de": "Hướng dẫn đính âm theo phương pháp VBA",
-   "ma": null,
-   "han": null,
-   "hv": null,
-   "quyen": null,
-   "ngay": "2026-11-05",
-   "bo": [
-    "Danh mục khác"
-   ],
-   "doi": "10.5281/zenodo.23966247",
-   "tai_ve": null,
-   "goc": "https://zenodo.org/records/23966247",
-   "tep": "bai/zenodo-23966247.html",
-   "files": 1,
-   "tim": "huong dan dinh am theo phuong phap vba danh muc khac",
-   "nhom": "dmk"
-  },
-  {
    "loai": "bai",
    "tieu_de": "CC0002 敦博本六祖壇經校訂全文 Đôn Bác Bản Lục Tổ Đàn Kinh Hiệu Đính Toàn Văn (01 quyển)",
    "ma": null,
@@ -11967,25 +12004,24 @@
    "khong_con_tren_blog": true
   },
   {
-   "loai": "bai",
+   "loai": "zenodo",
    "tieu_de": "五百名觀世音經 Kinh Ngũ Bách Danh Quán Thế Âm (01 quyển)",
    "ma": null,
    "han": "五百名觀世音經",
    "hv": "Kinh Ngũ Bách Danh Quán Thế Âm",
    "quyen": 1,
    "ma_phu": null,
+   "ngay": "2026-12-28",
    "bo": [
     "Danh mục khác"
    ],
-   "ngay": "2026-06-09",
-   "doi": "10.5281/zenodo.22053728",
-   "tai_ve": "https://drive.google.com/drive/folders/11sLlCoD_bRxkuG80bBUsEdg2vKO3GkU8?usp=sharing",
-   "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/06/kinh-ngu-bach-danh-quan-am-01-quyen.html",
-   "tep": "bai/2026-06-kinh-ngu-bach-danh-quan-am-01-quyen.html",
-   "files": 4,
+   "doi": "10.5281/zenodo.25723357",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25723357",
+   "tep": "bai/zenodo-25723357.html",
+   "files": 2,
    "tim": "五百名觀世音經 kinh ngu bach danh quan the am (01 quyen) danh muc khac",
-   "nhom": "dmk",
-   "khong_con_tren_blog": true
+   "nhom": "dmk"
   },
   {
    "loai": "zenodo",
@@ -12008,27 +12044,6 @@
    "nhom": "dmk"
   },
   {
-   "loai": "bai",
-   "tieu_de": "初等佛學教科書 Sơ Đẳng Phật Học Giáo Khoa Thư (01 quyển)",
-   "ma": null,
-   "han": "初等佛學教科書",
-   "hv": "Sơ Đẳng Phật Học Giáo Khoa Thư",
-   "quyen": 1,
-   "ma_phu": null,
-   "bo": [
-    "Danh mục khác"
-   ],
-   "ngay": "2026-06-10",
-   "doi": "10.5281/zenodo.22053678",
-   "tai_ve": "https://drive.google.com/drive/folders/11sLlCoD_bRxkuG80bBUsEdg2vKO3GkU8?usp=sharing",
-   "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/06/so-ang-phat-hoc-giao-khoa-thu-01-quyen.html",
-   "tep": "bai/2026-06-so-ang-phat-hoc-giao-khoa-thu-01-quyen.html",
-   "files": 4,
-   "tim": "初等佛學教科書 so dang phat hoc giao khoa thu (01 quyen) danh muc khac",
-   "nhom": "dmk",
-   "khong_con_tren_blog": true
-  },
-  {
    "loai": "zenodo",
    "tieu_de": "溈山警策文 Quy Sơn Cảnh Sách Văn (01 quyển)",
    "ma": null,
@@ -12047,27 +12062,6 @@
    "files": 2,
    "tim": "溈山警策文 quy son canh sach van (01 quyen) danh muc khac",
    "nhom": "dmk"
-  },
-  {
-   "loai": "bai",
-   "tieu_de": "溈山警策文 Quy Sơn Cảnh Sách Văn (01 quyển)",
-   "ma": null,
-   "han": "溈山警策文",
-   "hv": "Quy Sơn Cảnh Sách Văn",
-   "quyen": 1,
-   "ma_phu": null,
-   "bo": [
-    "Danh mục khác"
-   ],
-   "ngay": "2026-06-09",
-   "doi": "10.5281/zenodo.22053711",
-   "tai_ve": "https://drive.google.com/drive/folders/11sLlCoD_bRxkuG80bBUsEdg2vKO3GkU8?usp=sharing",
-   "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/06/quy-son-canh-sach-van-01-quyen.html",
-   "tep": "bai/2026-06-quy-son-canh-sach-van-01-quyen.html",
-   "files": 4,
-   "tim": "溈山警策文 quy son canh sach van (01 quyen) danh muc khac",
-   "nhom": "dmk",
-   "khong_con_tren_blog": true
   },
   {
    "loai": "bai",
@@ -12695,11 +12689,11 @@
     "Giới thiệu"
    ],
    "ngay": "2026-10-20",
-   "doi": "10.5281/zenodo.23487974",
+   "doi": "10.5281/zenodo.24419896",
    "tai_ve": null,
    "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/10/huong-dan-inh-am-han-viet-tren-kinh-van.html",
    "tep": "bai/2026-10-huong-dan-inh-am-han-viet-tren-kinh-van.html",
-   "files": 5,
+   "files": 1,
    "tim": "huong dan dinh am han viet tren kinh van han co bang phuong phap vba gioi thieu",
    "nhom": "khac"
   },
