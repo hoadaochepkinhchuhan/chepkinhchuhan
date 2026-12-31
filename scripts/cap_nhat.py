@@ -556,6 +556,67 @@ def doc_dang_bai(van_ban: str) -> list[dict]:
     return ds
 
 
+# ---------------------------------------------------------------- phiên bản
+def so_cua(d: dict) -> str | None:
+    return d["doi"].rsplit(".", 1)[-1] if d.get("doi") else None
+
+
+def la_mot_tai_lieu(d: dict) -> bool:
+    """Mục nói về MỘT tài liệu: trang tạo từ Zenodo / đăng tay, hoặc bài có mã tạng hay tên Hán.
+    Bài danh mục, bài tổng hợp trên blog thì không tính."""
+    return d.get("loai") in ("zenodo", "tay") or bool(d.get("ma") or d.get("han"))
+
+
+def loc_phien_ban(ds: list[dict], dem: dict) -> tuple[list[dict], list[dict]]:
+    """Mỗi tài liệu chỉ giữ MỘT mục, ứng với phiên bản mới nhất.
+
+    - Các phiên bản của cùng một tài liệu trên Zenodo chung một DOI khái niệm (conceptdoi);
+      bản ghi có số lớn hơn là phiên bản mới hơn.
+    - Bài còn trên blog luôn được giữ; DOI trong mục lục được nâng lên phiên bản mới nhất.
+    - Bài đã gỡ khỏi blog, trang Zenodo cũ… thì bỏ khi đã có mục mới hơn cho cùng tài liệu.
+    - Bài danh mục, bài tổng hợp (không có mã tạng, không có tên Hán) không bị đụng tới.
+    Trả về (danh sách giữ lại, danh sách bị bỏ).
+    """
+    khai_niem = {so: (r.get("doi_chung") or "").rsplit(".", 1)[-1]
+                 for so, r in dem.items() if r.get("doi_chung")}
+    moi_nhat: dict[str, str] = {}
+    for so, kn in khai_niem.items():
+        if so.isdigit() and (kn not in moi_nhat or int(so) > int(moi_nhat[kn])):
+            moi_nhat[kn] = so
+
+    def con_tren_blog(d):
+        return d.get("loai") in ("bai", "trang") and not d.get("khong_con_tren_blog")
+
+    def hang(d):   # cao hơn = nên giữ
+        so = so_cua(d)
+        return (con_tren_blog(d), int(so) if so and so.isdigit() else 0, d.get("loai") in ("bai", "trang"))
+
+    def gom(ds, khoa_cua):
+        nhom, le = {}, []
+        for d in ds:
+            k = khoa_cua(d) if la_mot_tai_lieu(d) else None
+            (nhom.setdefault(k, []) if k else le).append(d)
+        giu, bo = list(le), []
+        for cac in nhom.values():
+            song = [d for d in cac if con_tren_blog(d)]
+            chon = song or [max(cac, key=hang)]
+            giu += chon
+            bo += [d for d in cac if not any(d is c for c in chon)]
+        return giu, bo
+
+    # lượt 1: cùng tài liệu trên Zenodo (cùng DOI khái niệm)
+    giu, bo1 = gom(ds, lambda d: khai_niem.get(so_cua(d) or ""))
+    # lượt 2: cùng mã tạng (vd. T0251) mà khác bản ghi Zenodo
+    giu, bo2 = gom(giu, lambda d: d.get("ma"))
+
+    for d in giu:   # mục lục trỏ tới phiên bản mới nhất
+        so = so_cua(d)
+        kn = khai_niem.get(so or "")
+        if kn and moi_nhat.get(kn) and int(moi_nhat[kn]) > int(so):
+            d["doi"] = f"10.5281/zenodo.{moi_nhat[kn]}"
+    return giu, bo1 + bo2
+
+
 # ---------------------------------------------------------------- chính
 def ghi_trang(tep: str, *, tieu_de: str, goc: str, nhan: list[str], tt: dict,
               thong_tin: str, hop_tai: str, noi_dung: str, cap_nhat: str):
@@ -653,15 +714,24 @@ def xu_ly(nguon: Nguon):
             d["khong_con_tren_blog"] = True
 
     # 4. Mục từ Zenodo / dang-bai.txt chưa có trên blog (kể cả bài blog đã lưu từ trước)
-    bai_blog = danh_sach + giu_blog
-    doi_da_co = {d["doi"].rsplit(".", 1)[-1] for d in bai_blog if d.get("doi")}
-    theo_ma = {d["ma"]: d for d in bai_blog if d.get("ma")}
+    #    - Bản ghi Zenodo đã có bài blog riêng (còn hay đã gỡ) trỏ ĐÚNG số đó → bỏ qua, như trước.
+    #      Bài danh mục / bài tổng hợp nhiều kinh không tính là bài riêng.
+    #    - Bài CÒN trên blog nói về một tài liệu → mọi phiên bản của tài liệu đó đều không
+    #      tạo trang riêng (bài blog được trỏ sang phiên bản mới nhất ở bước 5).
+    #    - Bài đã gỡ khỏi blog không chặn phiên bản MỚI: phiên bản mới có trang riêng,
+    #      còn bài cũ bị bỏ ở bước 5.
+    bai_song = [d for d in danh_sach if la_mot_tai_lieu(d)]
+    doi_da_co = {so_cua(d) for d in danh_sach + giu_blog if d.get("doi") and la_mot_tai_lieu(d)}
+    kn_song = {(dem.get(so_cua(d)) or {}).get("doi_chung", "").rsplit(".", 1)[-1]
+               for d in bai_song if d.get("doi")} - {""}
+    theo_ma = {d["ma"]: d for d in giu_blog if d.get("ma") and not d.get("doi")}
+    theo_ma.update({d["ma"]: d for d in bai_song if d.get("ma")})
     ngoai_blog = {}   # khóa: mã tạng hoặc số bản ghi Zenodo
     for r in ban_ghi:
         so = str(r.get("id") or r.get("recid"))
         md = r.get("metadata") or {}
         chung = (r.get("conceptdoi") or "").rsplit(".", 1)[-1]
-        if so in doi_da_co or (chung and chung in doi_da_co):
+        if so in doi_da_co or (chung and chung in kn_song):
             continue
         tieu_de = (md.get("title") or "").strip() or f"Zenodo {so}"
         tt = tach_tieu_de_tu_do(tieu_de)
@@ -670,6 +740,9 @@ def xu_ly(nguon: Nguon):
             if not d["doi"]:          # bài blog chưa ghi DOI → bổ sung từ Zenodo
                 d["doi"] = f"10.5281/zenodo.{so}"
             continue
+        cu_hon = ngoai_blog.get(tt["ma"] or so)
+        if cu_hon and so.isdigit() and str(cu_hon["so"]).isdigit() and int(cu_hon["so"]) > int(so):
+            continue   # cùng mã: giữ bản ghi mới nhất
         p = LamSach(lambda u: u)
         p.feed(md.get("description") or "")
         p.close()
@@ -707,8 +780,22 @@ def xu_ly(nguon: Nguon):
     if ngoai_blog:
         print(f"Ngoài blog: {len(ngoai_blog)} mục từ Zenodo / dang-bai.txt")
 
-    # 5. Ghi trang
+    # 5. Gom mọi mục (mới lấy về + bản lưu cũ), chỉ giữ phiên bản mới nhất của mỗi tài liệu
+    tep_da_co = {d["tep"] for d in danh_sach} | {d["tep"] for d in giu_blog}
+    cu_ngoai_blog = [d for d in muc_cu if d.get("loai") in ("zenodo", "tay")
+                     and d["tep"] not in tep_da_co and (GOC / d["tep"]).exists()]
+    danh_sach, bo_di = loc_phien_ban(danh_sach + giu_blog + cu_ngoai_blog, dem)
+    con_lai = {d["tep"] for d in danh_sach}
+    for d in bo_di:
+        if d["tep"] not in con_lai:
+            (GOC / d["tep"]).unlink(missing_ok=True)
+    if bo_di:
+        print(f"Bỏ {len(bo_di)} mục là phiên bản cũ hoặc trùng tài liệu")
+
+    # 6. Ghi trang
     for muc, nhan, tt, noi_dung in can_ghi:
+        if not any(muc is d for d in danh_sach):
+            continue
         so = muc["doi"].rsplit(".", 1)[-1] if muc["doi"] else None
         z = dem.get(so) if so else None
         if z and z.get("files"):
@@ -726,20 +813,6 @@ def xu_ly(nguon: Nguon):
                   nhan=nhan, tt=tt, thong_tin=thong_tin,    hop_tai=(hop_tai_ve(muc, z) if muc["loai"] not in ("bai", "trang") else ""),
                   noi_dung=noi_dung, cap_nhat=cap_nhat)
 
-    # 6. Giữ lại các mục đã lưu mà lần này không thấy. Đây là bản dự phòng nên không xóa gì.
-    #    Riêng trang Zenodo / đăng tay nào nay đã có bài blog tương ứng thì bỏ để khỏi trùng.
-    danh_sach += giu_blog
-    tep_da_co = {d["tep"] for d in danh_sach}
-    doi_hien = {d["doi"] for d in danh_sach if d.get("doi")}
-    ma_hien = {d["ma"] for d in danh_sach if d.get("ma")}
-    for d in muc_cu:
-        if d.get("loai") not in ("zenodo", "tay") or d["tep"] in tep_da_co:
-            continue
-        if (d.get("doi") in doi_hien) or (d.get("ma") in ma_hien):
-            (GOC / d["tep"]).unlink(missing_ok=True)
-            continue
-        if (GOC / d["tep"]).exists():
-            danh_sach.append(d)
 
     for d in danh_sach:
         d["nhom"] = nhom_cua(d)
