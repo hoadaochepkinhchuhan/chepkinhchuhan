@@ -16241,5 +16241,23 @@
 "url": "https://zenodo.org/records/25796791/files/%E6%BA%88%E5%B1%B1%E8%AD%A6%E7%AD%96%E6%96%87%20Quy%20S%C6%A1n%20C%E1%BA%A3nh%20S%C3%A1ch%20V%C4%83n%20%2801%20quy%E1%BB%83n%29%20-%20file%20%C4%91%E1%BB%8Dc.pdf?download=1"
 }
 ]
+},
+"25870616": {
+"tieu_de": "竹窗隨筆 Trúc Song Tùy Bút (01 quyển)",
+"ngay": "2027-01-01",
+"doi_chung": "10.5281/zenodo.22053611",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "竹窗隨筆 Trúc Song Tùy Bút (01 quyển) - file đọc.pdf",
+"kb": 3950,
+"url": "https://zenodo.org/records/25870616/files/%E7%AB%B9%E7%AA%97%E9%9A%A8%E7%AD%86%20Tr%C3%BAc%20Song%20T%C3%B9y%20B%C3%BAt%20%2801%20quy%E1%BB%83n%29%20-%20file%20%C4%91%E1%BB%8Dc.pdf?download=1"
+},
+{
+"ten": "竹窗隨筆 Trúc Song Tùy Bút (01 quyển) - file đọc.docx",
+"kb": 1712,
+"url": "https://zenodo.org/records/25870616/files/%E7%AB%B9%E7%AA%97%E9%9A%A8%E7%AD%86%20Tr%C3%BAc%20Song%20T%C3%B9y%20B%C3%BAt%20%2801%20quy%E1%BB%83n%29%20-%20file%20%C4%91%E1%BB%8Dc.docx?download=1"
+}
+]
 }
 }
