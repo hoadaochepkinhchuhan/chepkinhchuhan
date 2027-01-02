@@ -1,12 +1,12 @@
 {
  "tong": {
-  "cap_nhat": "2027-01-02T08:11+07:00",
-  "so_bai": 623,
+  "cap_nhat": "2027-01-02T14:57+07:00",
+  "so_bai": 622,
   "so_kinh": 605,
   "so_quyen": 1896,
   "so_doi": 638,
   "blog_ok": true,
-  "dau_moc": "2027-01-02T04:53:05.771+07:00"
+  "dau_moc": "2027-01-02T14:51:08.916+07:00"
  },
  "muc": [
   {
@@ -11787,24 +11787,23 @@
    "khong_con_tren_blog": true
   },
   {
-   "loai": "bai",
+   "loai": "zenodo",
    "tieu_de": "T85N2920 僧伽和尚欲入涅槃說六度經 Kinh Tăng Già Hòa Thượng Dục Nhập Niết Bàn Thuyết Lục Độ (01 quyển)",
    "ma": "T85n2920",
    "han": "僧伽和尚欲入涅槃說六度經",
    "hv": "Kinh Tăng Già Hòa Thượng Dục Nhập Niết Bàn Thuyết Lục Độ",
    "quyen": 1,
+   "ngay": "2027-01-02",
    "bo": [
     "Bộ Nghi Tợ"
    ],
-   "ngay": "2026-06-15",
-   "doi": "10.5281/zenodo.22058341",
-   "tai_ve": "https://drive.google.com/drive/folders/11sLlCoD_bRxkuG80bBUsEdg2vKO3GkU8?usp=sharing",
-   "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/06/t85n2920-kinh-tang-gia-hoa-thuong-duc.html",
-   "tep": "bai/2026-06-t85n2920-kinh-tang-gia-hoa-thuong-duc.html",
+   "doi": "10.5281/zenodo.25888697",
+   "tai_ve": null,
+   "goc": "https://zenodo.org/records/25888697",
+   "tep": "bai/zenodo-25888697.html",
    "files": 2,
    "tim": "t85n2920 僧伽和尚欲入涅槃說六度經 kinh tang gia hoa thuong duc nhap niet ban thuyet luc do (01 quyen) bo nghi to",
-   "nhom": "T",
-   "khong_con_tren_blog": true
+   "nhom": "T"
   },
   {
    "loai": "bai",
@@ -13156,7 +13155,7 @@
   },
   {
    "loai": "bai",
-   "tieu_de": "[ĐẠI CHÁNH TẠNG] TẬP 27 & TẬP 28 & TẬP 29",
+   "tieu_de": "[ĐẠI CHÁNH TẠNG] TẬP 26B & TẬP 27 & TẬP 28 & TẬP 29",
    "ma": null,
    "han": null,
    "hv": null,
@@ -13170,7 +13169,7 @@
    "tai_ve": null,
    "goc": "https://hoadaochepkinhchuhan.blogspot.com/2026/11/ai-chanh-tang-tap-27-tap-28-tap-29.html",
    "tep": "bai/2026-11-ai-chanh-tang-tap-27-tap-28-tap-29.html",
-   "tim": "[dai chanh tang] tap 27 & tap 28 & tap 29 bo ty dam danh muc",
+   "tim": "[dai chanh tang] tap 26b & tap 27 & tap 28 & tap 29 bo ty dam danh muc",
    "nhom": "khac"
   },
   {

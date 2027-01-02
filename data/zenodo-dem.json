@@ -16259,5 +16259,23 @@
 "url": "https://zenodo.org/records/25870616/files/%E7%AB%B9%E7%AA%97%E9%9A%A8%E7%AD%86%20Tr%C3%BAc%20Song%20T%C3%B9y%20B%C3%BAt%20%2801%20quy%E1%BB%83n%29%20-%20file%20%C4%91%E1%BB%8Dc.docx?download=1"
 }
 ]
+},
+"25888697": {
+"tieu_de": "T85N2920 僧伽和尚欲入涅槃說六度經 Kinh Tăng Già Hòa Thượng Dục Nhập Niết Bàn Thuyết Lục Độ (01 quyển)",
+"ngay": "2027-01-02",
+"doi_chung": "10.5281/zenodo.22058340",
+"giay_phep": "cc-by-nc-sa-4.0",
+"files": [
+{
+"ten": "T85n2920_001 - file đọc.docx",
+"kb": 873,
+"url": "https://zenodo.org/records/25888697/files/T85n2920_001%20-%20file%20%C4%91%E1%BB%8Dc.docx?download=1"
+},
+{
+"ten": "T85N2920 僧伽和尚欲入涅槃說六度經 - file đọc.pdf",
+"kb": 839,
+"url": "https://zenodo.org/records/25888697/files/T85N2920%20%E5%83%A7%E4%BC%BD%E5%92%8C%E5%B0%9A%E6%AC%B2%E5%85%A5%E6%B6%85%E6%A7%83%E8%AA%AA%E5%85%AD%E5%BA%A6%E7%B6%93%20-%20file%20%C4%91%E1%BB%8Dc.pdf?download=1"
+}
+]
 }
 }
